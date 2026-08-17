@@ -3,226 +3,129 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Filippo Stanghellini — Curriculum Vitae</title>
-  <meta name="description" content="Academic and professional CV of Filippo Stanghellini. Data Science master's student at UniTrento. Research assistant experience, publication, skills, and contacts." />
-
-  <meta property="og:title" content="Filippo Stanghellini — CV" />
-  <meta property="og:description" content="Data Science master's student at UniTrento. Research assistant experience, publication, skills, and contacts." />
+  <title>Filippo Stanghellini</title>
+  <meta name="description" content="Filippo Stanghellini — Data Science master's student at the University of Trento." />
+  <meta property="og:title" content="Filippo Stanghellini" />
+  <meta property="og:description" content="Data Science master's student at the University of Trento." />
   <meta property="og:type" content="website" />
   <meta name="color-scheme" content="light dark" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet" />
-  
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <style>
-    :root{
-      --bg: #ffffff; --fg: #0f172a; --muted: #475569; --primary: #0ea5e9; --primary-ink:#0c4a6e; --border:#e2e8f0; --chip:#f1f5f9; --code:#0b1020;
-    }
-    @media (prefers-color-scheme: dark){:root{--bg:#0b1020;--fg:#e5e7eb;--muted:#94a3b8;--primary:#38bdf8;--primary-ink:#bae6fd;--border:#1f2937;--chip:#111827;--code:#0b1020;}}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6;}
-    a{color:var(--primary);text-decoration:none}
-    a:hover{text-decoration:underline}
-    .container{max-width:960px;margin:0 auto;padding:24px}
-    header{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:24px 0 8px;border-bottom:1px solid var(--border)}
-    .title{display:flex;flex-direction:column;gap:6px}
-    h1{margin:0;font-size:clamp(28px,4vw,40px);line-height:1.1}
-    .subtitle{color:var(--muted)}
-    .meta{color:var(--muted);font-size:0.95rem}
-    nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
-    .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--border);border-radius:999px;background:var(--chip);font-size:0.95rem;color:var(--fg)}
-    main{display:grid;gap:28px;padding:24px 0}
-    section{border:1px solid var(--border);border-radius:14px;padding:20px}
-    section header{display:flex;align-items:center;justify-content:space-between;border:0;padding:0 0 8px}
-    section h2{margin:0;font-size:1.25rem}
-    .grid{display:grid;gap:16px}
-    .two-col{grid-template-columns:1.1fr 1fr}
-    @media (max-width:840px){.two-col{grid-template-columns:1fr}}
-    .item{display:grid;gap:6px;padding-left:14px;border-left:3px solid var(--border)}
-    .item h3{margin:0;font-size:1.05rem}
-    .item .when{color:var(--muted);font-size:0.92rem}
-    .item .org{font-weight:600}
-    .item ul{margin:8px 0 0 18px}
-    .item li{margin:4px 0}
-    .chips{display:flex;flex-wrap:wrap;gap:8px}
-    .chip{background:var(--chip);border:1px solid var(--border);padding:6px 10px;border-radius:999px;font-size:0.92rem}
-    footer{padding:20px 0 48px;color:var(--muted);font-size:0.92rem}
-    @media print{nav,.actions,footer{display:none}section{break-inside:avoid}body{background:#fff;color:#000}}
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="title">
-        <h1>Filippo Stanghellini</h1>
-        <div class="subtitle">Master's student in Data Science · University of Trento</div>
-        <div class="meta">Verona, Italy · Status: Learning things @ UniTrento</div>
-      </div>
-      <nav>
-        <a class="pill" href="#contact"><i class="fa-regular fa-envelope"></i> Contact</a>
-        <a class="pill" href="#education"><i class="fa-solid fa-graduation-cap"></i> Education</a>
-        <a class="pill" href="#experience"><i class="fa-regular fa-clock"></i> Experience</a>
-        <a class="pill" href="#projects"><i class="fa-solid fa-diagram-project"></i> Projects</a>
-        <a class="pill" href="#publications"><i class="fa-regular fa-file-lines"></i> Publications</a>
-        <a class="pill" href="#skills"><i class="fa-solid fa-screwdriver-wrench"></i> Skills</a>
-        <a class="pill" href="#languages"><i class="fa-solid fa-language"></i> Languages</a>
-        <a class="pill" href="#certifications"><i class="fa-solid fa-certificate"></i> Certifications</a>
-      </nav>
+  <div class="page">
+    <header class="hero">
+      <h1>Filippo Stanghellini</h1>
+      <p>Master's student in Data Science · University of Trento</p>
     </header>
 
     <main>
-      <section id="contact">
-        <header><h2>Contact</h2></header>
-        <div class="chips">
-          <span class="chip" id="emailChip">stanghelliniifilippo@gmail.com</span>
-          <button id="copyEmailBtn" class="pill" type="button" aria-label="Copy email" style="cursor:pointer">
-            <i class="fa-regular fa-copy" aria-hidden="true"></i>
-          </button>
-          <a class="chip" href="https://github.com/filippostanghellini" target="_blank" rel="noopener">github.com/filippostanghellini</a>
-          <a class="chip" href="https://www.linkedin.com/in/filippo-stanghellini-117643279" target="_blank" rel="noopener">linkedin.com/in/filippo-stanghellini</a>
-        </div>
-      </section>
-
-      <section id="education">
-        <header><h2>Education</h2></header>
-        <div class="grid">
-          <article class="item">
-            <div class="when">2024 – Current</div>
-            <h3>Master's Degree in Data Science</h3>
-            <div class="org">University of Trento</div>
-          </article>
-          <article class="item">
-            <div class="when">2020 – 2023</div>
-            <h3>Bachelor's Degree in Cognitive Psychology</h3>
-            <div class="org">University of Trento</div>
-          </article>
-        </div>
-      </section>
-
-      <section id="experience">
-        <header><h2>Experience</h2></header>
-        <div class="grid">
-          <article class="item">
-            <div class="when">2023</div>
-            <h3>University Research Assistant (Internship)</h3>
-            <ul>
-              <p>Developed a Cognitive Network based on the items of the DASS questionnaire (Depression Anxiety Stress Scale) using Python and the EmoAtlas library to build a semantic-syntactic network. Performed graph analysis in R (degree, closeness, modularity, assortativity) and applied various clustering techniques to identify main conceptual communities.
-                In the second phase, built a Psychometric Network using the EGAnet package to estimate the number of factors and assess their stability through bootstrap methods, comparing results with the theoretical structure of the DASS.
-                Finally, conducted a comparative analysis between the two networks using the Jaccard Index, highlighting a significant overlap between semantic communities and psychometric factors.</p>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects">
-        <header><h2>Projects</h2></header>
-        <article class="item">
-          <h3><a href="https://github.com/filippostanghellini/Crop-Disease-Prediction-and-Alert-System" target="_blank" rel="noopener">Crop Disease Prediction and Alert System</a></h3>
-          <p>The Crop Disease Prediction and Alert System is a comprehensive real-time agricultural monitoring platform designed to detect, predict, and alert on potential crop disease outbreaks.</p>
-        </article>
-        <article class="item">
-          <h3><a href="https://github.com/university-project-WWW/clip-image-retrieval" target="_blank" rel="noopener">CLIP Image Retrieval</a></h3>
-          <p>A CLIP-based image retrieval system with ViT-L/14, Circle Loss, and advanced re-ranking & TTA for accurate visual search.</p>
-        </article>
-         <article class="item">
-          <h3><a href="https://github.com/filippostanghellini/DocFinder" target="_blank" rel="noopener">DocFinder</a></h3>
-          <p>DocFinder is a local-first CLI for indexing and searching PDF documents using semantic embeddings stored in SQLite. Everything runs on your machine, no external services required.</p>
-        </article>
-        <article class="item">
-          <h3><a href="https://github.com/filippostanghellini/micro-learning" target="_blank" rel="noopener">Micro Learning</a></h3>
-          <p>Micro Learning is a terminal-based application that generates True/False quizzes from PDF files. It extracts text from your study materials and uses AI to create interactive quizzes, helping you review and reinforce key concepts efficiently.</p>
-        </article>
-        <article class="item">
-          <h3><a href="https://github.com/filippostanghellini/Explainability-project" target="_blank" rel="noopener">Explainability Project</a></h3>
-          <p>Comparative analysis of Explainable AI (XAI) methods using Captum for bird species classification on the CUB-200-2011 dataset.</p>
-        </article>
-        <article class="item">
-          <h3><a href="https://github.com/filippostanghellini/Application-of-ChoiceBasedAnalysis" target="_blank" rel="noopener">Business Project</a></h3>
-          <p>This repository contains the implementation of a Choice-Based Conjoint analysis to study user preferences regarding AI assistant features (e.g., ChatGPT).\</p>
-        </article>
-      </section>
-
-      <section id="publications">
-        <header><h2>Publications</h2></header>
-        <article class="item">
-          <div class="when">2023</div>
-          <h3>Stanghellini, F., Perinelli, E., Lombardi, L., &amp; Stella, M.</h3>
-          <p><em>Introducing semantic loadings: Bridging cognitive network science with network psychometrics for understanding depression, anxiety and stress.</em></p>
-          <p>Link: <a href="https://advances.in/psychology/10.56296/aip00008/" target="_blank" rel="noopener">advances.in/psychology/10.56296/aip00008/</a></p>
-        </article>
-      </section>
-
-      <section id="skills">
-        <header><h2>Skills</h2></header>
-        <div class="grid two-col">
-          <div>
-            <h3>Programming</h3>
-            <div class="chips">
-              <span class="chip">Python</span>
-              <span class="chip">R</span>
+      <section class="section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="rows">
+          <div class="work-row">
+            <div class="work-meta institution">
+              <img class="institution-logo" src="assets/unitrento.jpg" alt="University of Trento logo" />
+              <span>University of Trento</span>
+            </div>
+            <div class="work-details">
+              <div class="role">
+                <span class="role-title">Master's Degree in Data Science</span>
+                <span class="role-date">Current</span>
+              </div>
             </div>
           </div>
-          <div>
-            <h3>Areas of Expertise</h3>
-            <div class="chips">
-              <span class="chip">Machine Learning</span>
-              <span class="chip">Deep Learning</span>
-              <span class="chip">Statistics</span>
+          <div class="work-row">
+            <div class="work-meta institution">
+              <img class="institution-logo" src="assets/unitrento.jpg" alt="University of Trento logo" />
+              <span>University of Trento</span>
+            </div>
+            <div class="work-details">
+              <div class="role">
+                <span class="role-title">Bachelor's Degree in Cognitive Psychology</span>
+                <span class="role-date">2020 – 2023</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="languages">
-        <header><h2>Languages</h2></header>
-        <div class="chips">
-          <span class="chip">Italian — Native language</span>
-          <span class="chip">English — B2</span>
+      <section class="section" id="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="rows">
+          <div class="work-row">
+            <div class="work-meta institution">
+              <img class="institution-logo" src="assets/colibryx.jpg" alt="Colibryx logo" />
+              <span>Colibryx</span>
+            </div>
+            <div class="work-details">
+              <div class="role">
+                <span class="role-title">Data Scientist Intern</span>
+                <span class="role-date">2026</span>
+              </div>
+              <p class="subtext">Agent evaluation </p>
+            </div>
+          </div>
+          <div class="work-row">
+            <div class="work-meta institution">
+              <img class="institution-logo" src="assets/unibz.jpg" alt="unibz logo" />
+              <span>unibz</span>
+            </div>
+            <div class="work-details">
+              <div class="role">
+                <span class="role-title">Data4Econ Hackaton</span>
+                <span class="role-date">2026</span>
+              </div>
+              <p class="subtext">Time series analysis</p>
+            </div>
+          </div>
+          <div class="work-row">
+            <div class="work-meta institution">
+              <img class="institution-logo" src="assets/unitrento.jpg" alt="University of Trento logo" />
+              <span>University of Trento</span>
+            </div>
+            <div class="work-details">
+              <div class="role">
+                <span class="role-title">University Research Assistant</span>
+                <span class="role-date">2023</span>
+              </div>
+              <p class="subtext">Cognitive network analysis</p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="certifications">
-        <header><h2>Certifications</h2></header>
-        <article class="item">
-          <div class="when">Data Science Orientation</div>
-          <p>View certification: <a href="https://www.credly.com/badges/c88b20e9-80f5-4d3f-a477-089a92768664/linked_in_profile" target="_blank" rel="noopener">credly.com/badges/c88b20e9-80f5-4d3f-a477-089a92768664</a></p>
-        </article>
+      <section class="section" id="publications">
+        <h2 class="section-title">Publications</h2>
+        <div class="rows">
+          <a class="work-row work-link" href="https://doi.org/10.56296/aip00008" target="_blank" rel="noopener">
+            <div class="work-meta">Advances in Psychology</div>
+            <div class="work-details">
+              <div class="role">
+                <span class="role-title">Introducing semantic loadings in factor analysis: Bridging network psychometrics and cognitive networks for understanding depression, anxiety and stress</span>
+                <span class="role-date">2023</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </div>
+            </div>
+          </a>
+        </div>
       </section>
+
     </main>
 
-    <footer>
-      <div>© <span id="year"></span> Filippo Stanghellini · Last updated for academic use.</div>
+    <footer class="site-footer" aria-label="Site links">
+      <div class="footer-group">
+        <a class="footer-link" href="https://www.linkedin.com/in/filippo-stanghellini-117643279" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="footer-link" href="https://github.com/filippostanghellini" target="_blank" rel="noopener">GitHub</a>
+        <a class="footer-link" href="mailto:stanghelliniifilippo@gmail.com">Email</a>
+      </div>
+      <div class="footer-group">
+        <a class="footer-link footer-secondary" href="projects.html">Projects</a>
+      </div>
     </footer>
   </div>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-
-  <!-- Copy-to-clipboard script -->
-  <script>
-    (function () {
-      const copyBtn = document.getElementById("copyEmailBtn");
-      const emailChip = document.getElementById("emailChip");
-      if (!copyBtn || !emailChip) return;
-
-      copyBtn.addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(emailChip.textContent.trim());
-          copyBtn.setAttribute("aria-label", "Copied");
-          copyBtn.innerHTML = '<i class="fa-solid fa-check" aria-hidden="true"></i>';
-          setTimeout(() => {
-            copyBtn.setAttribute("aria-label", "Copy email");
-            copyBtn.innerHTML = '<i class="fa-regular fa-copy" aria-hidden="true"></i>';
-          }, 1500);
-        } catch {
-          alert("Copy failed");
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
